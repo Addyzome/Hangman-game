@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hangman Game</title>
+  <meta name="description" content="Challenging Hangman Game with colorful design." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <section class="game-container" aria-label="Hangman Game Area">
+      <!-- Canvas for drawing -->
+      <canvas id="hangmanCanvas" width="200" height="250" aria-label="Hangman Drawing Area"></canvas>
+
+      <!-- Word display -->
+      <div class="word" id="wordDisplay" aria-label="Word to Guess"></div>
+
+      <!-- Incorrect letters -->
+      <div class="incorrect-letters-container">
+        <h3>Incorrect Letters</h3>
+        <div id="incorrectLetters"></div>
+      </div>
+
+      <!-- Alphabet buttons -->
+      <div class="letters" id="letterButtons" aria-label="Alphabet Buttons"></div>
+
+      <!-- Game message -->
+      <p id="message" aria-live="polite"></p>
+
+      <!-- Restart button -->
+      <button id="restartBtn" aria-label="Restart Game">Restart</button>
+    </section>
+  </main>
+
+  <footer>
+    
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
